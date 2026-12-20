@@ -1,0 +1,165 @@
+[
+  {
+    "id": "survivors-template",
+    "brand": "Saltmire",
+    "name": "Survivors Template for Godot 4 — Vampire Survivors-Like Roguelite Arena Kit (GDScript Source Code)",
+    "price": "9.99",
+    "cur": "USD",
+    "url": "https://saltmire.itch.io/survivors-template",
+    "cat": "Game template / Godot 4",
+    "desc": "Complete Vampire Survivors-like roguelite arena game template for Godot 4 with full GDScript source code. Enemy waves, XP gems, level-up upgrade choices, weapons, player progression and arena gameplay loop ready to reskin and ship.",
+    "specs": [
+      "Engine: Godot 4",
+      "Language: GDScript, full source code included",
+      "Genre: roguelite arena / survivors-like",
+      "Delivery: instant digital download on itch.io",
+      "Best for: indie devs who want a playable survivors-like base instead of building wave, XP and upgrade systems from scratch"
+    ]
+  },
+  {
+    "id": "saltmire-impact",
+    "brand": "Saltmire",
+    "name": "Saltmire Impact for Godot 4 — Game Feel Addon",
+    "price": "8.99",
+    "cur": "USD",
+    "url": "https://saltmire.itch.io/saltmire-impact",
+    "cat": "Godot 4 addon / game feel",
+    "desc": "Game feel addon for Godot 4 that makes hits land: impact feedback, hit-stop, screen shake, knockback and damage feedback for 2D combat.",
+    "specs": [
+      "Engine: Godot 4",
+      "Focus: game feel / juice for combat",
+      "Delivery: instant digital download on itch.io",
+      "Best for: 2D action games that feel flat when attacks connect"
+    ]
+  },
+  {
+    "id": "saltmire-hitbox",
+    "brand": "Saltmire",
+    "name": "Saltmire Hitbox for Godot 4 — Hitbox2D & Hurtbox2D Combat Addon",
+    "price": "7.99",
+    "cur": "USD",
+    "url": "https://saltmire.itch.io/saltmire-hitbox",
+    "cat": "Godot 4 addon / combat",
+    "desc": "Hitbox2D and Hurtbox2D combat addon for Godot 4: active frames, damage areas, invincibility windows and clean hit detection for 2D games.",
+    "specs": [
+      "Engine: Godot 4",
+      "Components: Hitbox2D, Hurtbox2D",
+      "Delivery: instant digital download on itch.io",
+      "Best for: platformers, beat-em-ups and 2D action combat"
+    ]
+  },
+  {
+    "id": "saltmire-save",
+    "brand": "Saltmire",
+    "name": "Saltmire Save for Godot 4 — Save and Load System Addon",
+    "price": "4.99",
+    "cur": "USD",
+    "url": "https://saltmire.itch.io/saltmire-save",
+    "cat": "Godot 4 addon / save system",
+    "desc": "Save and load system addon for Godot 4: persistent player progress, settings and game state with a simple API.",
+    "specs": [
+      "Engine: Godot 4",
+      "Focus: save slots and persistent data",
+      "Delivery: instant digital download on itch.io",
+      "Best for: any Godot game that needs reliable saving without boilerplate"
+    ]
+  },
+  {
+    "id": "saltmire-complete-collection",
+    "brand": "Saltmire",
+    "name": "Saltmire Complete Collection — All 4 Godot 4 Products Bundle",
+    "price": "19.16",
+    "cur": "USD",
+    "url": "https://itch.io/s/243118/saltmire-complete-collection",
+    "cat": "Bundle / Godot 4",
+    "desc": "Bundle with all four paid Saltmire Godot 4 products: Survivors Template, Impact, Hitbox and Save, at 40% off the combined price (US$ 31.96 bought separately).",
+    "specs": [
+      "Includes: Survivors Template, Saltmire Impact, Saltmire Hitbox, Saltmire Save",
+      "Engine: Godot 4",
+      "Discount: 40% vs buying separately",
+      "Delivery: instant digital download on itch.io"
+    ]
+  },
+  {
+    "id": "saltmire-hitbox-unity",
+    "brand": "Saltmire",
+    "name": "Saltmire Hitbox 2D - Combat Damage System (Unity)",
+    "price": "4.99",
+    "cur": "USD",
+    "url": null,
+    "cat": "Unity Asset Store / combat",
+    "desc": "Combat damage system for Unity 2D games: hitbox/hurtbox detection, damage handling and invincibility. Published on the Unity Asset Store by Saltmire.",
+    "specs": [
+      "Engine: Unity",
+      "Focus: 2D combat hit detection and damage",
+      "Status: published on Unity Asset Store (direct link to be added)",
+      "Best for: Unity 2D action games"
+    ]
+  },
+  {
+    "id": "guia-21-dias",
+    "brand": "Frequência Interior",
+    "name": "21 Dias de Palavra e Energia — 5 minutos por dia para mudar sua frequência interior",
+    "price": "19.90",
+    "cur": "BRL",
+    "url": "https://pay.kiwify.com.br/5aAjmH3",
+    "cat": "Guia digital / espiritualidade (PT-BR)",
+    "desc": "Guia digital em português de 45 páginas, 21 capítulos, um por dia, com práticas de 5 minutos para mudar o estado interior: paz, gratidão, perdão, fé e presença. Inclui áudios bônus de práticas guiadas e respiração. Sem promessa de cura, dinheiro ou relacionamento: a proposta é mudar por dentro, porque você atrai o que você é.",
+    "specs": [
+      "Formato: PDF, 45 páginas, 21 capítulos",
+      "Idioma: português (Brasil)",
+      "Bônus: 8 áudios de práticas guiadas (7 manhãs + respiração de 5 minutos)",
+      "Entrega: imediata pela Kiwify após o pagamento",
+      "Tempo por dia: cerca de 5 minutos"
+    ]
+  },
+  {
+    "id": "livro-voce-atrai",
+    "brand": "Frequência Interior",
+    "name": "Você Atrai o Que Você É — Frequência Interior, Paz e o Estado de Onde Você Vive (Livro 1)",
+    "price": "14.90",
+    "cur": "BRL",
+    "url": null,
+    "cat": "E-book / espiritualidade (PT-BR)",
+    "desc": "Livro digital em português, 26 capítulos curtos com prática diária, sobre frequência interior, paz, perdão, gratidão, dinheiro e amor pelo estado de dentro. Primeiro volume da série Frequência Interior. Em breve na Amazon Kindle.",
+    "specs": [
+      "Formato: e-book (Kindle)",
+      "Idioma: português (Brasil)",
+      "Extensão: cerca de 50 páginas, 26 capítulos",
+      "Status: pronto, publicação na Amazon em breve"
+    ]
+  },
+  {
+    "id": "saltmire-horde",
+    "brand": "Saltmire",
+    "name": "Saltmire Horde for Godot 4 — Survivors Expansion Kit: Bosses, Weapon Evolutions & Meta Progression (GDScript Code)",
+    "price": "9.99",
+    "cur": "USD",
+    "url": "https://saltmire.itch.io/saltmire-horde",
+    "cat": "Godot 4 addon / survivors-like expansion",
+    "desc": "Survivors expansion kit for Godot 4: wave director, pooled hordes with spatial hashing, telegraphed 3-phase bosses, weapon evolutions and meta-progression, plus a balance simulator. Built for the stage after the basic survivors tutorial, when a game needs bosses, build depth and horde performance.",
+    "specs": [
+      "Engine: Godot 4",
+      "Language: GDScript, source code included",
+      "Includes: wave director, enemy pool + spatial hash, 3-phase bosses with telegraphs, weapon evolutions, meta-progression, balance simulator",
+      "Delivery: instant digital download on itch.io",
+      "Best for: survivors-like / roguelite arena games that already have the basic loop and need bosses, evolutions and performance"
+    ]
+  },
+  {
+    "id": "livro-dinheiro-responde",
+    "brand": "Frequência Interior",
+    "name": "O Dinheiro Responde a Quem Você É — Frequência Interior: prosperidade como estado, não como frase (Livro 2)",
+    "price": "14.90",
+    "cur": "BRL",
+    "url": null,
+    "cat": "E-book / espiritualidade e prosperidade (PT-BR)",
+    "desc": "Livro digital em português, segundo volume da série Frequência Interior, sobre dinheiro e prosperidade pelo estado interior: quem a pessoa é por dentro, não frases positivas repetidas. Sem promessa de riqueza. Em breve na Amazon Kindle.",
+    "specs": [
+      "Formato: e-book (Kindle)",
+      "Idioma: português (Brasil)",
+      "Extensão: cerca de 50 páginas, 39 capítulos curtos",
+      "Status: pronto, publicação na Amazon em breve"
+    ]
+  }
+]

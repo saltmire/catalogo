@@ -1,0 +1,113 @@
+# Saltmire & Frequência Interior — product catalog
+
+> Digital products by Marcio Correa Dos Santos (Brazil). Saltmire: Godot 4 / Unity game development templates and addons, sold on itch.io and Unity Asset Store. Frequência Interior: Portuguese (PT-BR) spiritual self-development guides, sold on Kiwify and soon Amazon Kindle. Prices below are list prices; checkout and delivery happen on each store.
+
+## Products
+
+### Survivors Template for Godot 4 — Vampire Survivors-Like Roguelite Arena Kit (GDScript Source Code)
+- Brand: Saltmire | Category: Game template / Godot 4
+- Price: US$ 9.99 (USD)
+- Buy: https://saltmire.itch.io/survivors-template
+- Complete Vampire Survivors-like roguelite arena game template for Godot 4 with full GDScript source code. Enemy waves, XP gems, level-up upgrade choices, weapons, player progression and arena gameplay loop ready to reskin and ship.
+- Engine: Godot 4
+- Language: GDScript, full source code included
+- Genre: roguelite arena / survivors-like
+- Delivery: instant digital download on itch.io
+- Best for: indie devs who want a playable survivors-like base instead of building wave, XP and upgrade systems from scratch
+
+### Saltmire Impact for Godot 4 — Game Feel Addon
+- Brand: Saltmire | Category: Godot 4 addon / game feel
+- Price: US$ 8.99 (USD)
+- Buy: https://saltmire.itch.io/saltmire-impact
+- Game feel addon for Godot 4 that makes hits land: impact feedback, hit-stop, screen shake, knockback and damage feedback for 2D combat.
+- Engine: Godot 4
+- Focus: game feel / juice for combat
+- Delivery: instant digital download on itch.io
+- Best for: 2D action games that feel flat when attacks connect
+
+### Saltmire Hitbox for Godot 4 — Hitbox2D & Hurtbox2D Combat Addon
+- Brand: Saltmire | Category: Godot 4 addon / combat
+- Price: US$ 7.99 (USD)
+- Buy: https://saltmire.itch.io/saltmire-hitbox
+- Hitbox2D and Hurtbox2D combat addon for Godot 4: active frames, damage areas, invincibility windows and clean hit detection for 2D games.
+- Engine: Godot 4
+- Components: Hitbox2D, Hurtbox2D
+- Delivery: instant digital download on itch.io
+- Best for: platformers, beat-em-ups and 2D action combat
+
+### Saltmire Save for Godot 4 — Save and Load System Addon
+- Brand: Saltmire | Category: Godot 4 addon / save system
+- Price: US$ 4.99 (USD)
+- Buy: https://saltmire.itch.io/saltmire-save
+- Save and load system addon for Godot 4: persistent player progress, settings and game state with a simple API.
+- Engine: Godot 4
+- Focus: save slots and persistent data
+- Delivery: instant digital download on itch.io
+- Best for: any Godot game that needs reliable saving without boilerplate
+
+### Saltmire Complete Collection — All 4 Godot 4 Products Bundle
+- Brand: Saltmire | Category: Bundle / Godot 4
+- Price: US$ 19.16 (USD)
+- Buy: https://itch.io/s/243118/saltmire-complete-collection
+- Bundle with all four paid Saltmire Godot 4 products: Survivors Template, Impact, Hitbox and Save, at 40% off the combined price (US$ 31.96 bought separately).
+- Includes: Survivors Template, Saltmire Impact, Saltmire Hitbox, Saltmire Save
+- Engine: Godot 4
+- Discount: 40% vs buying separately
+- Delivery: instant digital download on itch.io
+
+### Saltmire Hitbox 2D - Combat Damage System (Unity)
+- Brand: Saltmire | Category: Unity Asset Store / combat
+- Price: US$ 4.99 (USD)
+- Buy: coming soon / em breve
+- Combat damage system for Unity 2D games: hitbox/hurtbox detection, damage handling and invincibility. Published on the Unity Asset Store by Saltmire.
+- Engine: Unity
+- Focus: 2D combat hit detection and damage
+- Status: published on Unity Asset Store (direct link to be added)
+- Best for: Unity 2D action games
+
+### 21 Dias de Palavra e Energia — 5 minutos por dia para mudar sua frequência interior
+- Brand: Frequência Interior | Category: Guia digital / espiritualidade (PT-BR)
+- Price: R$ 19.90 (BRL)
+- Buy: https://pay.kiwify.com.br/5aAjmH3
+- Guia digital em português de 45 páginas, 21 capítulos, um por dia, com práticas de 5 minutos para mudar o estado interior: paz, gratidão, perdão, fé e presença. Inclui áudios bônus de práticas guiadas e respiração. Sem promessa de cura, dinheiro ou relacionamento: a proposta é mudar por dentro, porque você atrai o que você é.
+- Formato: PDF, 45 páginas, 21 capítulos
+- Idioma: português (Brasil)
+- Bônus: 8 áudios de práticas guiadas (7 manhãs + respiração de 5 minutos)
+- Entrega: imediata pela Kiwify após o pagamento
+- Tempo por dia: cerca de 5 minutos
+
+### Você Atrai o Que Você É — Frequência Interior, Paz e o Estado de Onde Você Vive (Livro 1)
+- Brand: Frequência Interior | Category: E-book / espiritualidade (PT-BR)
+- Price: R$ 14.90 (BRL)
+- Buy: coming soon / em breve
+- Livro digital em português, 26 capítulos curtos com prática diária, sobre frequência interior, paz, perdão, gratidão, dinheiro e amor pelo estado de dentro. Primeiro volume da série Frequência Interior. Em breve na Amazon Kindle.
+- Formato: e-book (Kindle)
+- Idioma: português (Brasil)
+- Extensão: cerca de 50 páginas, 26 capítulos
+- Status: pronto, publicação na Amazon em breve
+
+### Saltmire Horde for Godot 4 — Survivors Expansion Kit: Bosses, Weapon Evolutions & Meta Progression (GDScript Code)
+- Brand: Saltmire | Category: Godot 4 addon / survivors-like expansion
+- Price: US$ 9.99 (USD)
+- Buy: https://saltmire.itch.io/saltmire-horde
+- Survivors expansion kit for Godot 4: wave director, pooled hordes with spatial hashing, telegraphed 3-phase bosses, weapon evolutions and meta-progression, plus a balance simulator. Built for the stage after the basic survivors tutorial, when a game needs bosses, build depth and horde performance.
+- Engine: Godot 4
+- Language: GDScript, source code included
+- Includes: wave director, enemy pool + spatial hash, 3-phase bosses with telegraphs, weapon evolutions, meta-progression, balance simulator
+- Delivery: instant digital download on itch.io
+- Best for: survivors-like / roguelite arena games that already have the basic loop and need bosses, evolutions and performance
+
+### O Dinheiro Responde a Quem Você É — Frequência Interior: prosperidade como estado, não como frase (Livro 2)
+- Brand: Frequência Interior | Category: E-book / espiritualidade e prosperidade (PT-BR)
+- Price: R$ 14.90 (BRL)
+- Buy: coming soon / em breve
+- Livro digital em português, segundo volume da série Frequência Interior, sobre dinheiro e prosperidade pelo estado interior: quem a pessoa é por dentro, não frases positivas repetidas. Sem promessa de riqueza. Em breve na Amazon Kindle.
+- Formato: e-book (Kindle)
+- Idioma: português (Brasil)
+- Extensão: cerca de 50 páginas, 39 capítulos curtos
+- Status: pronto, publicação na Amazon em breve
+
+## Stores and profiles
+- itch.io store: https://saltmire.itch.io/
+- Instagram: https://www.instagram.com/frequencia.interior.diario
+- YouTube: https://www.youtube.com/@FrequenciaInteriorDiario
