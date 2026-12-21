@@ -119,14 +119,14 @@
     "name": "Você Atrai o Que Você É — Frequência Interior, Paz e o Estado de Onde Você Vive (Livro 1)",
     "price": "14.90",
     "cur": "BRL",
-    "url": null,
+    "url": "https://pay.kiwify.com.br/GcOtdE7",
     "cat": "E-book / espiritualidade (PT-BR)",
-    "desc": "Livro digital em português, 26 capítulos curtos com prática diária, sobre frequência interior, paz, perdão, gratidão, dinheiro e amor pelo estado de dentro. Primeiro volume da série Frequência Interior. Em breve na Amazon Kindle.",
+    "desc": "Livro digital em português (PDF, 91 páginas), 26 capítulos curtos com prática diária, sobre frequência interior, paz, perdão, gratidão, dinheiro e amor pelo estado de dentro. Primeiro volume da série Frequência Interior. À venda na Kiwify, entrega imediata na área de membros.",
     "specs": [
-      "Formato: e-book (Kindle)",
+      "Formato: PDF, 91 páginas",
       "Idioma: português (Brasil)",
-      "Extensão: cerca de 50 páginas, 26 capítulos",
-      "Status: pronto, publicação na Amazon em breve"
+      "Extensão: 26 capítulos",
+      "Entrega: imediata pela Kiwify após o pagamento"
     ]
   },
   {
@@ -170,14 +170,48 @@
     "name": "O Dinheiro Responde a Quem Você É — Frequência Interior: prosperidade como estado, não como frase (Livro 2)",
     "price": "14.90",
     "cur": "BRL",
-    "url": null,
+    "url": "https://pay.kiwify.com.br/MfeoNER",
     "cat": "E-book / espiritualidade e prosperidade (PT-BR)",
-    "desc": "Livro digital em português, segundo volume da série Frequência Interior, sobre dinheiro e prosperidade pelo estado interior: quem a pessoa é por dentro, não frases positivas repetidas. Sem promessa de riqueza. Em breve na Amazon Kindle.",
+    "desc": "Livro digital em português (PDF, 95 páginas), segundo volume da série Frequência Interior, sobre dinheiro e prosperidade pelo estado interior: quem a pessoa é por dentro, não frases positivas repetidas. Sem promessa de riqueza. À venda na Kiwify, entrega imediata na área de membros.",
     "specs": [
-      "Formato: e-book (Kindle)",
+      "Formato: PDF, 95 páginas",
       "Idioma: português (Brasil)",
-      "Extensão: cerca de 50 páginas, 39 capítulos curtos",
-      "Status: pronto, publicação na Amazon em breve"
+      "Extensão: 39 capítulos curtos",
+      "Entrega: imediata pela Kiwify após o pagamento"
+    ]
+  },
+  {
+    "id": "livro-perdao-muda",
+    "brand": "Frequência Interior",
+    "name": "O Perdão Muda Quem Você É — Frequência Interior: iluminar a sombra, soltar a mágoa e voltar para dentro (Livro 3)",
+    "price": "14.90",
+    "cur": "BRL",
+    "url": "https://pay.kiwify.com.br/EJTu6PV",
+    "cat": "E-book / espiritualidade e perdão (PT-BR)",
+    "desc": "Livro digital em português (PDF, 90 páginas), terceiro volume da série Frequência Interior, sobre perdão, sombra e mágoa pelo estado interior: soltar o que prende por dentro, sem frases positivas repetidas. À venda na Kiwify, entrega imediata na área de membros.",
+    "specs": [
+      "Formato: PDF, 90 páginas",
+      "Idioma: português (Brasil)",
+      "Extensão: 39 capítulos curtos",
+      "Entrega: imediata pela Kiwify após o pagamento"
+    ]
+  },
+  {
+    "id": "jornada-21-dias",
+    "brand": "Frequência Interior",
+    "name": "Jornada 21 Dias — o caminho guiado para mudar sua frequência interior",
+    "price": "47.00",
+    "cur": "BRL",
+    "url": "https://pay.kiwify.com.br/E3EzuAO",
+    "cat": "Programa guiado / espiritualidade (PT-BR)",
+    "desc": "Condução guiada de 21 dias em português para mudar a frequência interior: guia completo em PDF, diário de registro dos 21 dias e áudios guiados das manhãs com prática de respiração de 5 minutos, na área de membros da Kiwify. Sem promessa de cura, dinheiro ou relacionamento: você atrai o que você é.",
+    "specs": [
+      "Formato: área de membros Kiwify (PDFs + áudios)",
+      "Inclui: guia 21 Dias de Palavra e Energia (45 páginas)",
+      "Inclui: diário de registro dos 21 dias (22 páginas)",
+      "Inclui: 8 áudios guiados (7 manhãs + respiração de 5 minutos)",
+      "Idioma: português (Brasil)",
+      "Entrega: imediata pela Kiwify após o pagamento"
     ]
   }
 ]
