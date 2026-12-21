@@ -147,6 +147,24 @@
     ]
   },
   {
+    "id": "saltmire-horde-lite",
+    "brand": "Saltmire",
+    "name": "Saltmire Horde Lite for Godot 4 — Free Survivors-Like Horde Kit (GDScript Code)",
+    "price": "0.00",
+    "cur": "USD",
+    "url": "https://saltmire.itch.io/saltmire-horde-lite",
+    "cat": "Godot 4 addon / survivors-like horde (free, MIT)",
+    "desc": "Free survivors-like horde kit for Godot 4: minute-by-minute wave director, pooled enemies with spatial hash and a lightweight horde enemy, plus a playable demo. MIT licensed. The free entry point to Saltmire Horde, the full expansion kit with bosses, weapon evolutions and meta-progression.",
+    "specs": [
+      "Engine: Godot 4.2+",
+      "Language: GDScript, source code included",
+      "License: MIT, free download (name your own price)",
+      "Includes: wave director, enemy pool + spatial hash, horde enemy, playable demo",
+      "Delivery: instant digital download on itch.io",
+      "Best for: survivors-like prototypes that need horde spawning and performance before buying the full Horde kit"
+    ]
+  },
+  {
     "id": "livro-dinheiro-responde",
     "brand": "Frequência Interior",
     "name": "O Dinheiro Responde a Quem Você É — Frequência Interior: prosperidade como estado, não como frase (Livro 2)",
