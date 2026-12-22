@@ -3,4 +3,7 @@
 <url><loc>https://saltmire.github.io/catalogo/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
 <url><loc>https://saltmire.github.io/catalogo/llms.txt</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://saltmire.github.io/catalogo/products.json</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://saltmire.github.io/catalogo/godot/vampire-survivors-template-godot-4.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://saltmire.github.io/catalogo/godot/game-feel-juice-godot-4.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://saltmire.github.io/catalogo/godot/hitbox-hurtbox-godot-4.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
